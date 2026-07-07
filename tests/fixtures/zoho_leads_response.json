@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": "3652397000000123001",
+      "First_Name": "Asha",
+      "Last_Name": "Rao",
+      "Email": "asha.rao@example.com",
+      "Phone": "+91-9876543210",
+      "Company": "Acme Learning Pvt Ltd",
+      "Owner": {"id": "3652397000000045011", "name": "Priya Sharma"},
+      "Lead_Status": "Contacted",
+      "Time": "2026-06-01T10:15:00+05:30",
+      "Change_Log_Time__s": "2026-06-10T09:00:00+05:30"
+    },
+    {
+      "id": "3652397000000123002",
+      "First_Name": "Karthik",
+      "Last_Name": "Iyer",
+      "Email": "karthik.iyer@example.com",
+      "Phone": "+91-9123456780",
+      "Company": "BeLyv Technologies",
+      "Owner": {"id": "3652397000000045012", "name": "Rahul Nair"},
+      "Lead_Status": "Qualified",
+      "Time": "2026-05-20T12:30:00+05:30",
+      "Change_Log_Time__s": "2026-06-15T14:45:00+05:30"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 2,
+    "page": 1,
+    "more_records": false
+  }
+}

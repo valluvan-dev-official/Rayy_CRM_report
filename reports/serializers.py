@@ -1,0 +1,161 @@
+from rest_framework import serializers
+
+
+class LeadSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    email = serializers.CharField(allow_null=True)
+    phone = serializers.CharField(allow_null=True)
+    company = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    status = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class ContactSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    email = serializers.CharField(allow_null=True)
+    phone = serializers.CharField(allow_null=True)
+    account_id = serializers.CharField(allow_null=True)
+    account_name = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class DealSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    amount = serializers.FloatField(allow_null=True)
+    stage = serializers.CharField(allow_null=True)
+    closing_date = serializers.CharField(allow_null=True)
+    account_id = serializers.CharField(allow_null=True)
+    account_name = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class AccountSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    industry = serializers.CharField(allow_null=True)
+    phone = serializers.CharField(allow_null=True)
+    website = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class UserSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    email = serializers.CharField(allow_null=True)
+    role = serializers.CharField(allow_null=True)
+    status = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class ProductSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    name = serializers.CharField()
+    category = serializers.CharField(allow_null=True)
+    price = serializers.FloatField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class TaskSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    subject = serializers.CharField()
+    status = serializers.CharField(allow_null=True)
+    due_date = serializers.CharField(allow_null=True)
+    priority = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class InvoiceSerializer(serializers.Serializer):
+    id = serializers.CharField()
+    subject = serializers.CharField()
+    amount = serializers.FloatField(allow_null=True)
+    status = serializers.CharField(allow_null=True)
+    account_id = serializers.CharField(allow_null=True)
+    account_name = serializers.CharField(allow_null=True)
+    owner_id = serializers.CharField(allow_null=True)
+    owner = serializers.CharField(allow_null=True)
+    created_at = serializers.CharField(allow_null=True)
+    updated_at = serializers.CharField(allow_null=True)
+    is_deleted = serializers.BooleanField()
+    deleted_at = serializers.CharField(allow_null=True)
+    source_system = serializers.CharField()
+    version = serializers.IntegerField()
+    synced_at = serializers.CharField(allow_null=True)
+    raw_payload = serializers.JSONField(allow_null=True)
+
+
+class SalesDashboardSerializer(serializers.Serializer):
+    total_deals = serializers.IntegerField()
+    total_amount = serializers.FloatField()
+    open_deals = serializers.IntegerField()
+    won_deals = serializers.IntegerField()
+    lost_deals = serializers.IntegerField()
+    amount_by_stage = serializers.DictField()
+
+
+class CrmDashboardSerializer(serializers.Serializer):
+    total_leads = serializers.IntegerField()
+    total_contacts = serializers.IntegerField()
+    total_accounts = serializers.IntegerField()
+    leads_by_status = serializers.DictField()

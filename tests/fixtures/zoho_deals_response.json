@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "3652397000000423001",
+      "Deal_Name": "Rayy Edutech - Annual License",
+      "Amount": 450000,
+      "Stage": "Closed Won",
+      "Closing_Date": "2026-05-30",
+      "Account_Name": {"id": "3652397000000323001", "name": "Rayy Edutech"},
+      "Owner": {"id": "3652397000000045012", "name": "Rahul Nair"},
+      "Created_Time": "2026-03-01T09:00:00+05:30",
+      "Modified_Time": "2026-05-30T18:00:00+05:30"
+    },
+    {
+      "id": "3652397000000423002",
+      "Deal_Name": "BeLyv Technologies - Pilot",
+      "Amount": 120000,
+      "Stage": "Negotiation",
+      "Closing_Date": "2026-07-15",
+      "Account_Name": {"id": "3652397000000323002", "name": "BeLyv Technologies"},
+      "Owner": {"id": "3652397000000045011", "name": "Priya Sharma"},
+      "Created_Time": "2026-06-01T09:00:00+05:30",
+      "Modified_Time": "2026-06-20T11:00:00+05:30"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 2,
+    "page": 1,
+    "more_records": false
+  }
+}

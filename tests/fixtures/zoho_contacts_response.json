@@ -1,0 +1,21 @@
+{
+  "data": [
+    {
+      "id": "3652397000000223001",
+      "First_Name": "Meera",
+      "Last_Name": "Pillai",
+      "Email": "meera.pillai@example.com",
+      "Phone": "+91-9988776655",
+      "Account_Name": {"id": "3652397000000323001", "name": "Rayy Edutech"},
+      "Owner": {"id": "3652397000000045011", "name": "Priya Sharma"},
+      "Created_Time": "2026-04-01T10:00:00+05:30",
+      "Modified_Time": "2026-06-01T10:00:00+05:30"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 1,
+    "page": 1,
+    "more_records": false
+  }
+}
