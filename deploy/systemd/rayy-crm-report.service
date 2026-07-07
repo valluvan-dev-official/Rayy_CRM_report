@@ -1,0 +1,24 @@
+[Unit]
+Description=Rayy CRM Reporting Gunicorn
+After=network.target
+
+[Service]
+User=root
+Group=www-data
+
+WorkingDirectory=/var/www/Rayy_CRM_report
+
+EnvironmentFile=/var/www/Rayy_CRM_report/.env
+Environment="PATH=/var/www/Rayy_CRM_report/.venv/bin"
+
+ExecStart=/var/www/Rayy_CRM_report/.venv/bin/gunicorn \
+          --workers 3 \
+          --chdir /var/www/Rayy_CRM_report \
+          --bind unix:/var/www/Rayy_CRM_report/gunicorn.sock \
+          reporting_service.wsgi:application
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

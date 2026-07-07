@@ -1,0 +1,23 @@
+[Unit]
+Description=Rayy CRM Celery Beat
+After=network.target redis.service
+
+[Service]
+Type=simple
+User=root
+Group=root
+
+WorkingDirectory=/var/www/Rayy_CRM_report
+
+EnvironmentFile=/var/www/Rayy_CRM_report/.env
+Environment="PATH=/var/www/Rayy_CRM_report/.venv/bin"
+
+ExecStart=/var/www/Rayy_CRM_report/.venv/bin/celery \
+    -A reporting_service beat \
+    -l info
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
